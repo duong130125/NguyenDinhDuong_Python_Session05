@@ -1,0 +1,10 @@
+2025-11-21 09:12:01 - Server started
+2025-11-21 11:03:55 - User login
+2025-11-20 15:22:10 - Server stopped
+2025-11-21 08:15:30 - Server started
+2025-11-21 09:42:10 - User admin logged in
+2025-11-21 10:03:55 - New order created
+2025-11-21 11:15:22 - Data backup completed
+2025-11-20 14:21:10 - Server stopped
+2025-11-19 16:50:44 - System maintenance scheduled
+2025-11-18 09:12:05 - Password changed
